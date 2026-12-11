@@ -1,0 +1,3 @@
+Bangun SATU entri make.fun: u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7 "The Robots Moved In: One-Line Joke Contest" ($2, gratis, opens 2026-12-10T09:00:00Z, deadline 2026-12-12T23:49:48Z).
+
+Ikuti skill ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md. Sesi build khusus. Work dir ~/workspace/makefun/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/ ; kit segar, kit-extract/, RULES gate persis. Repo publik baru, main.ts fresh + revisi multi-edit terpisah. README badge slug penuh, LICENSE SPDX MIT, homepage+topics. Tes 2 run byte-identical. Push HEAD==origin/main. prompt.txt. JANGAN submit. Laporkan repo/HEAD/tes.
